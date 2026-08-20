@@ -1,0 +1,10 @@
+# Eclipse
+/.metadata/
+/.project
+/.classpath
+/.settings/
+
+# Java
+*.class
+/bin/
+/target/
